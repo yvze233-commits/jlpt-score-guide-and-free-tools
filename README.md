@@ -73,3 +73,12 @@ N2 gives 105 minutes (N1 110 minutes) total for Language Knowledge + Reading. Ca
 - [JLPT N2/N1 高频易混语法辨析精讲](https://www.chongyaedu.com/news/guides/40.html)
 - [日语动词 12 种变形规律总表](https://www.chongyaedu.com/news/guides/34.html)
 - [冲鸭教育官网首页与免费小语种学习中心](https://www.chongyaedu.com/)
+
+---
+
+### New Reference Guide
+- **[Japanese Verb Conjugation & Te-Form Onbin Cheatsheet](docs/japanese-verb-conjugation-cheatsheet.md)** — Complete Godan/Ichidan/Irregular rules, *te-form* sound changes (*onbin*), the top Godan `-iru/-eru` look-alike traps, and JLPT N3–N1 spoken listening contractions (`ちゃう / とく / てる / なきゃ`).
+- **Interactive Practice Tools (Free, No Login Required)**:
+  - [Japanese Verb Conjugation Workshop](https://www.chongyaedu.com/tools/jp-verb) — Interactive stem-by-stem verb conjugator and drill sandbox.
+  - [Gojūon / 50-Sound Kana Practice](https://www.chongyaedu.com/tools/50yin) — Kana rows, voiced/unvoiced pairs, and pronunciation reference.
+  - [JLPT Score Calculator (N1–N5)](https://www.chongyaedu.com/en/jlpt-score-calculator) — Estimate scaled scores and verify the 19-point sectional pass threshold.
